@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react" with { "ssr": false };
+import { useState } from "react";
 
 type PageType = "home" | "services" | "doctors" | "appointments" | "contact";
 
